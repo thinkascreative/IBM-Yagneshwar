@@ -1,0 +1,27 @@
+# Rename this file to .gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+chroma_db/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+
+# Data (don't commit actual legal docs)
+data/legal_corpus/*.pdf
+data/legal_corpus/*.docx
+data/legal_corpus/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
